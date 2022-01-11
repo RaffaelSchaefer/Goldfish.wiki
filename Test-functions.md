@@ -26,7 +26,11 @@ int main() {
 
 ### toBeTrue
 
+toBeTrue checks if a result is true.
+
 ### toBeFalse
+
+toBeFalse checks if a result is false.
 
 ## Number Tests
 
