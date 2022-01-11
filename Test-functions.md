@@ -28,9 +28,17 @@ int main() {
 
 toBeTrue checks if a result is true.
 
+```c++
+Goldfish::toBeTrue(TestDescription, TestResult);
+```
+
 ### toBeFalse
 
 toBeFalse checks if a result is false.
+
+```c++
+Goldfish::toBeFalse(TestDescription, TestResult);
+```
 
 ## Number Tests
 
